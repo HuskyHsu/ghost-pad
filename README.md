@@ -57,6 +57,20 @@ flowchart LR
 
 </div>
 
+## Live Demo
+
+Real-world macro automation on a **Nintendo Switch** (automated Nugget farming loop via Geodude Self-Destruct): Ghost-Pad Desktop live timeline on top, Nintendo Switch built-in capture on the bottom.
+
+<div align="center">
+
+<a href="https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4">
+  <img src="docs/assets/demos/geodude-demo-poster.png" width="520" alt="Ghost-Pad Live Demo — Automated Macro on Nintendo Switch (4x Speed)" />
+</a>
+
+**[▶ Watch 4x Speed (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ Watch 2x Speed (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[Interactive Website →](https://huskyhsu.github.io/ghost-pad/)**
+
+</div>
+
 ## Features
 
 - **Tri-Input Bridge**: Merges physical gamepads (`gilrs` < 1ms polling for 8BitDo Micro, Pro Controller, Joy-Con), WASD keyboard controls, and 120Hz touch/mouse inputs with OR-merging, dynamic stick override, and one-click Mute.

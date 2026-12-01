@@ -57,6 +57,20 @@ flowchart LR
 
 </div>
 
+## 実機デモ動画
+
+実際の **Nintendo Switch** でのマクロ自動化デモ（ゴローン「じばく」によるきんのたま自動周回）：上段は Ghost-Pad デスクトップのリアルタイムタイムライン、下段は Nintendo Switch 本体の録画映像です。
+
+<div align="center">
+
+<a href="https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4">
+  <img src="docs/assets/demos/geodude-demo-poster.png" width="520" alt="Ghost-Pad 実機デモ動画 — Nintendo Switch 自動周回（4x 倍速）" />
+</a>
+
+**[▶ 4x 倍速版を見る (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ 2x 倍速版を見る (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[インタラクティブガイド →](https://huskyhsu.github.io/ghost-pad/?lang=ja)**
+
+</div>
+
 ## 主な機能
 
 - **3系統並行入力ブリッジ**：物理コントローラー（`gilrs` < 1ms ポーリング、8BitDo Micro / Pro コントローラー / Joy-Con 対応）、WASD キーボード操作、120Hz タッチ／マウス操作を統合。論理和（OR）マージ、スティック動的オーバーライド、ワンクリックミュートに対応。

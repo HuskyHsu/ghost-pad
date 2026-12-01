@@ -57,6 +57,20 @@ flowchart LR
 
 </div>
 
+## 實戰示範影片
+
+實際在 **Nintendo Switch** 執行的巨集自動化示範（自動刷金珠／隆隆石自爆循環）：上方為 Ghost-Pad 桌面端即時時序流，下方為 Nintendo Switch 實機內建錄影畫面。
+
+<div align="center">
+
+<a href="https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4">
+  <img src="docs/assets/demos/geodude-demo-poster.png" width="520" alt="Ghost-Pad 實戰示範影片 — Nintendo Switch 自動刷金珠（4x 倍速）" />
+</a>
+
+**[▶ 觀看 4x 倍速版 (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ 觀看 2x 倍速版 (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[互動式網站示範 →](https://huskyhsu.github.io/ghost-pad/?lang=zh-TW)**
+
+</div>
+
 ## 核心特色
 
 - **三路並行輸入橋接**：整合實體手把（`gilrs` < 1ms 輪詢，支援 8BitDo Micro、Pro Controller、Joy-Con）、WASD 鍵盤直控與 120Hz 螢幕觸控／滑鼠操作，具備按鍵聯集（OR）、搖桿動態覆蓋與一鍵靜音模式。
