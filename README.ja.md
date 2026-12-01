@@ -59,7 +59,7 @@ flowchart LR
 
 ## 実機デモ動画
 
-実際の **Nintendo Switch** でのマクロ自動化デモ（ゴローン「じばく」によるきんのたま自動周回）：上段は Ghost-Pad デスクトップのリアルタイムタイムライン、下段は Nintendo Switch 本体の録画映像です。
+実際の **Nintendo Switch** でのマクロ自動化デモ（イシツブテ「じばく」によるきんのたま自動周回）：上段は Ghost-Pad デスクトップのリアルタイムタイムライン、下段は Nintendo Switch 本体の録画映像です。
 
 <div align="center">
 

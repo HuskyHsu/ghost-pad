@@ -59,7 +59,7 @@ flowchart LR
 
 ## 實戰示範影片
 
-實際在 **Nintendo Switch** 執行的巨集自動化示範（自動刷金珠／隆隆石自爆循環）：上方為 Ghost-Pad 桌面端即時時序流，下方為 Nintendo Switch 實機內建錄影畫面。
+實際在 **Nintendo Switch** 執行的巨集自動化示範（自動刷金珠／小拳石自爆循環）：上方為 Ghost-Pad 桌面端即時時序流，下方為 Nintendo Switch 實機內建錄影畫面。
 
 <div align="center">
 
