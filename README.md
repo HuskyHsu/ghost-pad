@@ -65,8 +65,6 @@ Real-world macro automation on a **Nintendo Switch** (automated Nugget farming l
 
 https://github.com/user-attachments/assets/75812569-f37e-4cdd-ac28-8acf97b7d8d3
 
-**[▶ Watch 4x Speed (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ Watch 2x Speed (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[Interactive Website →](https://huskyhsu.github.io/ghost-pad/)**
-
 </div>
 
 ## Features
