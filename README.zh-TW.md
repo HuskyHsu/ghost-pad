@@ -61,9 +61,9 @@ flowchart LR
 
 實際在 **Nintendo Switch** 執行的巨集自動化示範（自動刷金珠／隆隆石自爆循環）：上方為 Ghost-Pad 桌面端即時時序流，下方為 Nintendo Switch 實機內建錄影畫面。
 
-https://github.com/user-attachments/assets/75812569-f37e-4cdd-ac28-8acf97b7d8d3
-
 <div align="center">
+
+https://github.com/user-attachments/assets/75812569-f37e-4cdd-ac28-8acf97b7d8d3
 
 **[▶ 觀看 4x 倍速版 (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ 觀看 2x 倍速版 (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[互動式網站示範 →](https://huskyhsu.github.io/ghost-pad/?lang=zh-TW)**
 

@@ -61,9 +61,9 @@ flowchart LR
 
 実際の **Nintendo Switch** でのマクロ自動化デモ（ゴローン「じばく」によるきんのたま自動周回）：上段は Ghost-Pad デスクトップのリアルタイムタイムライン、下段は Nintendo Switch 本体の録画映像です。
 
-https://github.com/user-attachments/assets/75812569-f37e-4cdd-ac28-8acf97b7d8d3
-
 <div align="center">
+
+https://github.com/user-attachments/assets/75812569-f37e-4cdd-ac28-8acf97b7d8d3
 
 **[▶ 4x 倍速版を見る (22s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_4x.mp4)** · **[▶ 2x 倍速版を見る (44s)](https://huskyhsu.github.io/ghost-pad/demos/Geodude_Self-Destruct_Nugget_16x18_2x.mp4)** · **[インタラクティブガイド →](https://huskyhsu.github.io/ghost-pad/?lang=ja)**
 
